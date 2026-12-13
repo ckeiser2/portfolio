@@ -85,7 +85,16 @@ When comparing the original sketch to the final engine implementation, several a
 
 ---
 
+### Github Repo
+https://github.com/ckeiser2/GSD511_Platfomer
+
+### Testing Document
+
+<img src="{{ site.baseurl }}/assets/img/Testing_doc.png" alt="Level Layout">
+
+
+
 ### Playable game below
 
-<iframe frameborder="0" src="https://itch.io/embed-upload/20781632?color=333333" allowfullscreen="" width="800" height="520"><a href="https://keiserdev.itch.io/platformer">Play NinjaFrogPlatformer on itch.io</a></iframe>
+<iframe frameborder="0" src="https://itch.io/embed-upload/21364464?color=333333" allowfullscreen="" width="800" height="520"><a href="https://keiserdev.itch.io/platformer">Play NinjaFrogPlatformer on itch.io</a></iframe>
 
