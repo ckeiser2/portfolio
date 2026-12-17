@@ -122,7 +122,7 @@ Based on these findings, my future development will focus on improving combat re
 
 
 ### Playable below
-<iframe frameborder="0" src="https://itch.io/embed-upload/21331088?color=333333" allowfullscreen="" width="640" height="380"><a href="https://keiserdev.itch.io/starshipcruiser">Play Starship Crusader on itch.io</a></iframe>
+<iframe frameborder="0" src="https://itch.io/embed-upload/21331088?color=333333" allowfullscreen="" width="1080" height="820"><a href="https://keiserdev.itch.io/starshipcruiser">Play Starship Crusader on itch.io</a></iframe>
 
 
 ---
