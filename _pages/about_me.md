@@ -29,13 +29,15 @@ profiles:
 <br>
 
 
-Grew up in a rural area of central Illinois. Graduated from the **University of Illinois** with a **Bachelor’s in Information Sciences** and a Minor in Game Studies and Design in Spring 2024. Currently working as a Senior IT Auditor for a consulting firm while also involved in their internal application/tool development team as a **python backend developer** in St.Louis, MO.
+## About Me
 
-Some of my gaming interests recently have been a mixture of indie and AAA titles including Slay the Spire, Hollow Knight, Balatro, League of Legends and Marvel Rivals. My favorite game series is Nintendo's "Pikmin", a fun mixture of an RTS, puzzle, and adventure. With an interesting art style and engaging level design.
+I grew up in rural Central Illinois and graduated from the **University of Illinois** in Spring 2024 with a **Bachelor’s degree in Information Sciences** and a minor in **Game Studies and Design**. I currently work as a **Senior IT Auditor** at a consulting firm in St. Louis, Missouri, where I also contribute to the organization's internal application and tool development team as a **Python Backend Developer**.
 
-My career and educational goals would involve working in the game industry in a technical design role, being able to design mechanics, features and more while also contributing from a programming/scripting perspective. 
+My interests in gaming span both indie and AAA titles, with recent favorites including *Slay the Spire*, *Hollow Knight*, *Balatro*, *League of Legends*, and *Marvel Rivals*. My favorite franchise, however, is Nintendo's *Pikmin* series, which I appreciate for its unique blend of real-time strategy, puzzle-solving, and adventure. Its distinctive art style, creative mechanics, and engaging level design are particularly inspiring.
 
-In my free time I enjoy learning new technical skills, gaming, reading and a mixture of weight and endurance training. I have run a couple 5k and 10ks this year. Additionally, pursuing a Unity junior developer and a Microsoft Power Platforms certification as well.
+My long-term career goal is to pursue a role in the **game development industry, particularly in technical design**. I am interested in working at the intersection of game design and programming, where I can contribute to designing and developing gameplay mechanics, systems, and features while bringing a technical perspective to the creative process.
+
+Outside of work and development, I enjoy expanding my technical skill set, playing games, reading, and maintaining an active lifestyle through a combination of strength and endurance training. I have participated in several 5K and 10K races and continue to challenge myself with new fitness goals. I am also working toward additional professional development opportunities, including the **Unity Junior Programmer** and **Microsoft Power Platform** certifications.
 
 ---
 
