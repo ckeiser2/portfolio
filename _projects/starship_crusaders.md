@@ -96,7 +96,7 @@ Initial playtesting was conducted with two participants to evaluate the core gam
 
 Several opportunities for improvement were also identified. The most notable feedback involved turret and projectile visibility, as some enemy attacks were difficult to recognize and avoid. Testers also suggested introducing additional enemy and turret types to create more varied combat encounters. Other recommendations included refining the difficulty curve, adjusting boss encounter positioning, and potentially adding features such as a boost mechanic and leaderboard.
 
-Based on these findings, my future development will focus on improving combat readability, adding more enemy variety, and balancing enemy difficulty. These adjustments from feedback will aim to adjust the difficulty, readability, and intuitiveness of the new player experience.
+Based on these findings, my future development will focus on improving combat readability, adding more enemy variety, and balancing enemy difficulty. These adjustments from feedback will aim to adjust the difficulty, readability, and intuitiveness of the new player experience. While adding more content overall.
 
 ---
 
