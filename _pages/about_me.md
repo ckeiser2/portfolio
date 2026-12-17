@@ -29,8 +29,6 @@ profiles:
 <br>
 
 
-## About Me
-
 I grew up in rural Central Illinois and graduated from the **University of Illinois** in Spring 2024 with a **Bachelor’s degree in Information Sciences** and a minor in **Game Studies and Design**. I currently work as a **Senior IT Auditor** at a consulting firm in St. Louis, Missouri, where I also contribute to the organization's internal application and tool development team as a **Python Backend Developer**.
 
 My interests in gaming span both indie and AAA titles, with recent favorites including *Slay the Spire*, *Hollow Knight*, *Balatro*, *League of Legends*, and *Marvel Rivals*. My favorite franchise, however, is Nintendo's *Pikmin* series, which I appreciate for its unique blend of real-time strategy, puzzle-solving, and adventure. Its distinctive art style, creative mechanics, and engaging level design are particularly inspiring.
