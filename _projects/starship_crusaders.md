@@ -69,6 +69,8 @@ Within the game there are currently 3 seperate enemies:
 
 Each seperate enemy script inherits from the base enemy.cs script base behaviors. The unique enemy scripts can then override these methods with their unique behaviors and structured enemy data.
 
+---
+
 ### Player Feedback
 
 Players had overall positive feedback regarding broadly game feel, noting how it was intuitive and easy to understand. Some notable feedback was around the placement, difficulty and readability around the turret enemy and struggling to know when it is looking at the player and firing a projectile.  
@@ -77,10 +79,10 @@ Players seemed optimistic about the possibilities behind tilting the ship and ba
 
 Although players noted being familiar with the genre there were still aspects of the game that were both new and unique to them personally.
 
-Some features they wished were in the game:
-- Brighter or more distinction for turret bullet design
-- Maybe different turret types: gatling turrets, missile turrets, etc.
-- A leaderboard for fastest clear times or high scores could be neat
+Question: Some features they wished were in the game:
+- Answer: Brighter or more distinction for turret bullet design
+- Answer: Maybe different turret types: gatling turrets, missile turrets, etc.
+- Answer: A leaderboard for fastest clear times or high scores could be neat
 
 Additional, notable feedback from the question: "Is there anything else you would like to share about your experience playing Starship Crusaders that wasn't covered by the questions above?"
 
@@ -88,7 +90,8 @@ Additional, notable feedback from the question: "Is there anything else you woul
 
 ---
 
-My perspective on the feedback:
+### My perspective on the feedback:
+
 Initial playtesting was conducted with two participants to evaluate the core gameplay mechanics, controls, level, and overall player experience in Starship Crusaders. Feedback was generally positive, with both testers highlighting the responsive spaceship movement, intuitive gameplay objectives, and smooth transition into the boss encounter.
 
 Several opportunities for improvement were also identified. The most notable feedback involved turret and projectile visibility, as some enemy attacks were difficult to recognize and avoid. Testers also suggested introducing additional enemy and turret types to create more varied combat encounters. Other recommendations included refining the difficulty curve, adjusting boss encounter positioning, and potentially adding features such as a boost mechanic and leaderboard.
