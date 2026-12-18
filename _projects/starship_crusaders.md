@@ -123,6 +123,48 @@ For my final polish submission I had previously identified various core pillars 
 
 ---
 
+### Technical Reflection
+
+1. My game is called "Starship Crusaders" a Sci-FI on rail shooter inspired by StarFox. 
+
+2. The player moves on the X and Y axis while the world/level is pulled towards the player on the z axis (using the LevelScroller) creating the signature on rails shooter feel. 
+
+3. The players movement is seperate from aiming the reticle as they are controlled seperately. 
+
+4. The player has a box collider covering their game object with the player tag and layer. The game will be notified if the player encounters an object (obstacle,enemy projectile,enemy) with a damage volume. When this happens the players health index script will go down by 1 until no health remains defeating the player. The project uses C# classes to seperate functions by scripts. Encapsulation is used to protect variables and provide others to other scripts when needed. 
+
+5. Inheritance can be shown through the Enemy class since all the other enemies can inherent shared behavior from that class while building out unqiue behavior from their own scripts. Polymorphism allows the different enemy types to be treated as instances of the same base class. 
+
+6. One example of an interface is IDamageable since instead of requiring a projectile to know the specific class of every object it hits, it can check whether the object handles IDamageable.
+
+7. Delegates and events are used in the gameplay events and user interface. When an enemy is destroyed the game will reaise a score related event. The HUD can read from that event and update the UI for the score.
+
+8. The way arrays, lists are used is through EnemyPathFollower and the formation logic as we are adding enemies to a modular tool for their formations and routes.
+
+9. The boss and its weakpoints are managed through the BossController, the controller contains the boss health, max health, and weak points. Weak points allow the player to hurt the boss up to 50% HP and then the boss converts to fight 2 where the weakpoints change location. The GameStateManager also helps the game transition to the boss fight once the player goes through the boss gate at the end of the scrolling portion of the level.
+
+10. The GameStateManager uses an enumerated GameState to represent different stages of gameplay. The state handles the scrolling portion of the level, boss, victory, defeat, and results. The manager takes into account the gameplay root, scrolling level, boss, and results to do this. These references allow the manager to control which groups of objects are active during different stages of gameplay. The OnGameStateChanged event allows other systems to respond to transitions without requiring the manager to directly control every component.
+
+11. One expansion/student authored change made was the implementation of a secondary fire. This allows the player more agency in combat with choosing to use their faster primary fire vs their second more powerful but slower fire. This also aids in dealing with enemies that are multi-hit or larger health enemies.
+
+12. The reason I chose this change was to give players more tools to engage with the game and to set up in the future more interesting ways that ability can function. (I.e. maybe the larger projectile could be a rocket that can break certain terrarin or defeat a certain kind of enemy/armour)
+
+13. I controlled the scope of the change by balancing the new ability by giving the player a reason to use the other fire. The primary fire is still more damage per a second (dps) but the second fire is still more damage in a singular shot. The fact it shoots slower greatly limits the ability compared to its counter part but still leaves room for it to have a function within the game.
+
+14. I implemented the change by following the same framework we created the first projectile. Including the secondary shot within the projectile script, giving it a unqiue look and prefab, giving it the playerprojectile tag and ensuring it behaved consistently and within expectations with all game objects.
+
+15. The 2 playtesters feedback I received did impact what I chose to change with my polished version of the game. As a developer I knew I had a few items of priority when adding new changes to the game. Watching the playtesters play this was one item of importance that occured in my mind as something that would be an exciting and necessary addition to gameplay.
+
+16. One technical problem that arose was the implementation of the turret enemy. During my initial implementation and playtesting this enemy caused a few issues. When first developing I had written the aiming portion of the turret script to track the players location and forgetting that the player was not moving on the z axis. I eventually realized this and remediated but it made for a reminder of what I need to consider when developing features is the foundational structure to the game. One of my playtesters also struggled greatly with this enemy that I personally thought was underwhelming which made be put myself in their position and did many renditions of what I could change to it to make it more player friendly. That's when I ultimately added the new design, projectile, and sfx to help.
+
+17. What I learned from this project was great foundational knowledge for game programming. Before joining this program I had made my own games and had not been as mindful with the building out of tools and managers in the same way as this project has shown me. I'm hoping to build on this knowledge going into next semester.
+
+18. One thing I would improve or redesign going forward is I would add a new system for items where the player could pick up upgrades or temporary buffs to help them through a stage. (i.e. shield, health, special ammo, invincibility)
+Additionally, I would improve my current levels and make more dynamic by having a various environments including snaking corridors and open spaces.
+
+
+
+---
 
 ### Controls
 
