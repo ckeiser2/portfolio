@@ -9,6 +9,8 @@ category: unity
 
 Title: Starship Crusader
 
+[Dev Blog and notes from masters](https://ckeiser2.github.io/portfolio/blog/2026/starship_crusader_dev/)
+
 *Game is playable below*
 
 ---
