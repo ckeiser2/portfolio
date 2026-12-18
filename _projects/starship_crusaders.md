@@ -100,6 +100,29 @@ Based on these findings, my future development will focus on improving combat re
 
 ---
 
+### Addressing feedback
+
+For my final polish submission I had previously identified various core pillars of feedback in order to address. 
+
+- Turret readability difficulty
+    Turrets have been addressed to be far more visble with their overall design and projectile being changed to be more reflective of when they are firing and where the projectile is and reducing it's ability to precisely track the players location.
+
+- Map/enemy redesign
+    Added far more variance to the overall level and enemy design, including additional lighting to the enemies to identify them from farther away and adding visual flare to the level.
+
+    Enemies such as "Scout" and "Heavy" have had their designs completely overhauled with Heavy additionally becoming completely grounded and much larger to seperate their behavior.
+
+- Added a new projectile.
+    By using right click on mouse or left click on controller the player fires a stronger but slower moving projectile to help with higher hp enemies.
+
+- By increasing the readability of turrets and changing the level layout, I have added incentives to using the dodge/roll mechanic.
+
+- Added some basic keybind ui in the bottom right hand corner to aid players in identifying the tools available to them during gameplay.
+
+- Added music and sound effects to aid in readability of when the player is performing an action, when the game is playing, and when enemies have shot a projectile.
+
+---
+
 
 ### Controls
 
@@ -108,21 +131,23 @@ Based on these findings, my future development will focus on improving combat re
 - Aim: Mouse
 - Roll:Q,E
 - Barrel Roll: Double Tap Roll Buttons
-- Shoot: M1
+- Primary Shot: Mouse1
+- Secondary Shot: Mouse2
 
 - Controller
 - Movement: Left stick
 - Aim: Right Stick
 - Roll: L/R Bumpers
 - Barrel Roll: Double Tap Roll Buttons
-- Shoot: RT
+- Primary Shot: RT
+- Secondary Shot: LT
 
 
 ---
 
 
 ### Playable below
-<iframe frameborder="0" src="https://itch.io/embed-upload/21331088?color=333333" allowfullscreen="" width="1080" height="820"><a href="https://keiserdev.itch.io/starshipcruiser">Play Starship Crusader on itch.io</a></iframe>
+<iframe frameborder="0" src="https://itch.io/embed-upload/21564266?color=333333" allowfullscreen="" width="1080" height="820"><a href="https://keiserdev.itch.io/starshipcruiser">Play Starship Crusader on itch.io</a></iframe>
 
 
 ---
