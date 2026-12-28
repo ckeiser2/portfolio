@@ -96,5 +96,4 @@ https://github.com/ckeiser2/GSD511_Platfomer
 
 ### Playable game below
 
-<iframe frameborder="0" src="https://itch.io/embed-upload/21364464?color=333333" allowfullscreen="" width="800" height="520"><a href="https://keiserdev.itch.io/platformer">Play NinjaFrogPlatformer on itch.io</a></iframe>
-
+<iframe frameborder="0" src="https://itch.io/embed-upload/22075151?color=333333" allowfullscreen="" width="800" height="520"><a href="https://keiserdev.itch.io/platformer">Play NinjaFrogPlatformer on itch.io</a></iframe>
